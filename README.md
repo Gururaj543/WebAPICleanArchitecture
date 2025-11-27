@@ -2,6 +2,14 @@ MyProject – Clean Architecture .NET 8 Web API (Dapper)
 
 This project demonstrates how to build a Clean Architecture Web API using ASP.NET Core, Dapper, and SQL Server.
 The goal is to create a maintainable, testable, and performance-focused solution with simple CRUD (Create, Read, Update, Delete) operations.
+MyProject/
+        
+        ├── src/
+        │   ├── MyProject.Api/           <-- Web API (Presentation Layer)
+        │   ├── MyProject.Application/   <-- Application Layer (Use Cases, DTOs, Interfaces)
+        │   ├── MyProject.Domain/        <-- Domain Layer (Entities, Value Objects, Business Rules)
+        │   └── MyProject.Infrastructure/ <-- Infrastructure Layer (Data Access, Repositories, External Services)
+        
 
 1. Architectural Overview
 
